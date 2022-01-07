@@ -15,4 +15,4 @@ This command reads one line from the config. Key is the name of the config varia
 This command sets the value of a line in the config. Key is the name of the config variable you want to read. Key supports tab completion. Value is what you want to set it to.
 
 ## /config save <plugin name>
-This command saves the config to the file. Typically, plugins will need to be reloaded before the config changes will be applied. If possible try to use the plugins reload command rather than the /reload command, as it can sometimes break certain plugins. If you a plugin such as PlugMan you can use that to reload an individual plugin rather than all of them.
+This command saves the config to the file. Typically, plugins will need to be reloaded before the config changes will be applied. If possible try to use the plugins reload command rather than the `/reload` command, as it can sometimes break certain plugins. If you a plugin such as PlugMan you can use that to reload an individual plugin rather than all of them.
