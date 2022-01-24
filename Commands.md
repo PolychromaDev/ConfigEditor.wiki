@@ -16,3 +16,6 @@ This command sets the value of a line in the config. Key is the name of the conf
 
 ## /config save \<plugin name\>
 This command saves the config to the file. Typically, plugins will need to be reloaded before the config changes will be applied. If possible try to use the plugins reload command rather than the `/reload` command, as it can sometimes break certain plugins. If you a plugin such as PlugMan you can use that to reload an individual plugin rather than all of them.
+
+## /config print \<plugin name\> [page number]
+This command prints out a section of the config. If page number is given, it will show that page rather than the first one.
